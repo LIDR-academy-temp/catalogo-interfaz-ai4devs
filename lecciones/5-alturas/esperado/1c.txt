@@ -1,0 +1,2 @@
+  ✓  1 lecciones/5-alturas/recorrido.spec.ts:5:1 › comprar una entrada de principio a fin (232ms)
+  1 passed (981ms)

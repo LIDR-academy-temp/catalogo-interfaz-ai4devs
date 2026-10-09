@@ -1,0 +1,3 @@
+.enlace:visited { color: #60A5FA; }
+.menu a:visited { color: #60A5FA; }
+.pie a:visited { color: #60A5FA; }

@@ -1,0 +1,3 @@
+lecciones/2-tokens/tienda/a-pelo.css:2  valor literal #1D4ED8
+lecciones/2-tokens/tienda/a-pelo.css:3  valor literal #1D4ED8
+14 valores literales fuera de la capa primitiva

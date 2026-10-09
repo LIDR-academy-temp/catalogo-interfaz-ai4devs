@@ -1,0 +1,5 @@
+ ✓  storybook (chromium)  lecciones/3-historias/aviso/frecuentes.stories.tsx > Informacion 365ms
+ ✓  storybook (chromium)  lecciones/3-historias/aviso/frecuentes.stories.tsx > Exito 18ms
+ ✓  storybook (chromium)  lecciones/3-historias/aviso/frecuentes.stories.tsx > Advertencia 16ms
+ ✓  storybook (chromium)  lecciones/3-historias/aviso/frecuentes.stories.tsx > Error Corto 17ms
+      Tests  4 passed (4)

@@ -1,0 +1,15 @@
+/* Capa de componente: lo único que leen los componentes. Cada token apunta a un semántico. */
+.boton-comprar { background: var(--color-accion-principal); color: var(--color-texto-sobre-accion); }
+.boton-seguir { background: var(--color-accion-principal); color: var(--color-texto-sobre-accion); }
+.enlace { color: var(--color-enlace); }
+.enlace-menu { color: var(--color-enlace); }
+.progreso-carrito { background: var(--color-accion-principal); }
+.campo:focus { border-color: var(--color-borde-foco); }
+.campo-buscar:focus { border-color: var(--color-borde-foco); }
+.etiqueta-oferta { color: var(--color-marca-detalle); }
+.paso-actual { border-bottom-color: var(--color-marca-detalle); }
+.icono-carrito { fill: var(--color-marca-detalle); }
+.insignia-nueva { background: var(--color-accion-principal); color: var(--color-texto-sobre-accion); }
+.enlace:visited { color: var(--color-enlace-visitado); }
+.menu a:visited { color: var(--color-enlace-visitado); }
+.pie a:visited { color: var(--color-enlace-visitado); }

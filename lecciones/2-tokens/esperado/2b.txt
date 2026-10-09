@@ -1,0 +1,5 @@
+[data-tema="oscuro"] {
+  --color-accion-principal: var(--azul-400);
+  --color-enlace: var(--azul-400);
+  --color-borde-foco: var(--azul-400);
+  --color-marca-detalle: var(--azul-400);

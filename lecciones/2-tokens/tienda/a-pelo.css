@@ -1,0 +1,15 @@
+/* La tienda de bicicletas tal como está: el azul de marca escrito a pelo. */
+.boton-comprar { background: #1D4ED8; color: #FFFFFF; }
+.boton-seguir { background: #1D4ED8; color: #FFFFFF; }
+.enlace { color: #1D4ED8; }
+.enlace-menu { color: #1D4ED8; }
+.progreso-carrito { background: #1D4ED8; }
+.campo:focus { border-color: #1D4ED8; }
+.campo-buscar:focus { border-color: #1D4ED8; }
+.etiqueta-oferta { color: #1D4ED8; }
+.paso-actual { border-bottom-color: #1D4ED8; }
+.icono-carrito { fill: #1D4ED8; }
+.insignia-nueva { background: #1D4ED8; color: #FFFFFF; }
+.enlace:visited { color: #1D4ED8; }
+.menu a:visited { color: #1D4ED8; }
+.pie a:visited { color: #1D4ED8; }

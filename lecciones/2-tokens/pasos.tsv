@@ -1,0 +1,11 @@
+# id	dónde	descripción	comando
+1a	app	El azul de marca escrito a pelo: dónde aparece	node lecciones/2-tokens/scripts/usos.mjs lecciones/2-tokens/tienda/a-pelo.css '#1D4ED8'
+1b	app	La sustitución ciega por un azul más claro: las catorce líneas que cambian	sed 's/#1D4ED8/#60A5FA/g' lecciones/2-tokens/tienda/a-pelo.css | diff lecciones/2-tokens/tienda/a-pelo.css - | grep '^>' | sed 's/^> //'
+1c	app	El borde del campo con foco, ya con el azul claro, sobre el fondo blanco del formulario: no llega al contraste	node lecciones/2-tokens/scripts/contraste.mjs '#60A5FA' '#FFFFFF'
+1d	app	Control: el mismo borde con el azul original	node lecciones/2-tokens/scripts/contraste.mjs '#1D4ED8' '#FFFFFF'
+2a	app	Con tokens: quién usa el color de acción principal, en una búsqueda de una palabra	node lecciones/2-tokens/scripts/usos.mjs lecciones/2-tokens/tienda/componentes.css 'color-accion-principal'
+2b	app	Con tokens: lo que cambia en el modo oscuro es la capa semántica	cat lecciones/2-tokens/tienda/oscuro.css
+2c	app	Con tokens: el enlace visitado no aparece entre los reapuntados	grep -c 'enlace-visitado' lecciones/2-tokens/tienda/oscuro.css || true
+2d	app	Con tokens: el borde con foco se ve en claro y en oscuro, cada uno sobre su fondo	node lecciones/2-tokens/scripts/contraste.mjs '#1D4ED8' '#FFFFFF'; node lecciones/2-tokens/scripts/contraste.mjs '#60A5FA' '#0F172A'
+3a	app	El vigilante sobre el CSS escrito a pelo: catorce valores literales	node lecciones/2-tokens/scripts/literales.mjs lecciones/2-tokens/tienda/a-pelo.css
+3b	app	El mismo vigilante sobre la capa de componente con tokens: ninguno	node lecciones/2-tokens/scripts/literales.mjs lecciones/2-tokens/tienda/componentes.css

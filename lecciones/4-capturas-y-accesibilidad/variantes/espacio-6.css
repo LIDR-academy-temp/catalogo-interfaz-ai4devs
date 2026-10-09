@@ -1,0 +1,2 @@
+/* El hueco base pasa de 8 a 6 píxeles. Es una línea. */
+:root { --espacio-base: 6px; }

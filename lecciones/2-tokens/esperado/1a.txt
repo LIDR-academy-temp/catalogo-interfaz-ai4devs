@@ -1,0 +1,4 @@
+12. .enlace:visited  →  color
+13. .menu a:visited  →  color
+14. .pie a:visited  →  color
+14 usos de #1D4ED8

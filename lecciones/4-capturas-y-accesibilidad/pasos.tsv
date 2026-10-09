@@ -1,0 +1,7 @@
+# id	dónde	descripción	comando
+1a	app	La línea base con el hueco de 8 píxeles y la comparación inmediata: nada cambió, nada se avisa	./scripts/l4.sh con-8
+1b	app	El hueco pasa a 6 y se lanza la suite funcional: en verde	./scripts/l4.sh funcional-6
+1c	app	El mismo cambio y la comparación de capturas: en rojo, con la cantidad de píxeles distintos	./scripts/l4.sh captura-6
+1d	app	Se acepta el cambio sin mirarlo y se repite la comparación: en verde, con el defecto ya convertido en referencia	./scripts/l4.sh aceptar-6
+2a	app	Una tarjeta que pinta la hora: la segunda captura, tres segundos después y sin tocar nada, falla; con la hora fijada pasa	./scripts/l4.sh reloj
+3a	app	La comprobación de accesibilidad sobre tres filas de acciones: dos violaciones, y un fallo que no ve	./scripts/l4.sh axe

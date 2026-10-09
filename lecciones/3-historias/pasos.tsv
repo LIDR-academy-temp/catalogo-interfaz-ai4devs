@@ -1,0 +1,5 @@
+# id	dónde	descripción	comando
+1a	app	Los cuatro estados que la aplicación produce a menudo, cada uno como una historia: todos en verde	npx vitest run --reporter=verbose --project=storybook lecciones/3-historias/aviso/frecuentes
+1b	app	El estado que casi nadie ve, como una historia más: el botón queda fuera de la caja del aviso	npx vitest run --reporter=verbose --project=storybook lecciones/3-historias/aviso/con-mensaje-largo
+2a	app	La historia del aviso de error sin función de interacción, con el botón sin conectar: en verde	npx vitest run --reporter=verbose --project=storybook lecciones/3-historias/aviso/sin-interaccion
+2b	app	La misma historia con función de interacción, contra el mismo componente: en rojo	npx vitest run --reporter=verbose --project=storybook lecciones/3-historias/aviso/con-interaccion

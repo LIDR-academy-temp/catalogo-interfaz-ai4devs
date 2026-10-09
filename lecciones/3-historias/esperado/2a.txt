@@ -1,0 +1,2 @@
+ ✓  storybook (chromium)  lecciones/3-historias/aviso/sin-interaccion.stories.tsx > Error Reintentar 367ms
+      Tests  1 passed (1)

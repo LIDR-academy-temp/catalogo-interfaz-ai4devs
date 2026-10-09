@@ -1,0 +1,4 @@
+  ✘  1 lecciones/5-alturas/recorrido.spec.ts:5:1 › comprar una entrada de principio a fin (5.2s)
+    Locator: getByText('Compra realizada: asiento A2')
+    Expected: visible
+    Error: element(s) not found

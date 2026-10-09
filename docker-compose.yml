@@ -1,0 +1,18 @@
+name: catalogo-interfaz-ai4devs
+
+# Un solo contenedor, el de Playwright (Node 24 y los navegadores ya instalados), desde el que se
+# ejecuta todo. No hace falta tener Node ni navegadores instalados. Las capturas de la lección 4
+# se toman siempre aquí dentro, con el mismo sistema y las mismas tipografías: es lo que hace que
+# la comparación de píxeles sea fiable en cualquier máquina.
+services:
+  app:
+    image: mcr.microsoft.com/playwright:v1.64.0-noble
+    working_dir: /repo
+    user: "${UID_GID:-1000:1000}"
+    volumes:
+      - .:/repo
+    environment:
+      HOME: /tmp
+      CI: "true"
+    ipc: host
+    profiles: ["herramientas"]

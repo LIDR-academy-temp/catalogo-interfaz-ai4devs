@@ -1,0 +1,3 @@
+ ×  storybook (chromium)  lecciones/5-alturas/tienda/pago.stories.tsx > Tarjeta Corta 228ms
+Unable to find an accessible element with the role "alert"
+    value="4242"

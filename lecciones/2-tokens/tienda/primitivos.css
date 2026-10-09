@@ -1,0 +1,8 @@
+/* Capa primitiva: la paleta. Aquí, y solo aquí, se escribe un valor literal. */
+:root {
+  --azul-400: #60A5FA;
+  --azul-600: #1D4ED8;
+  --morado-700: #6D28D9;
+  --blanco: #FFFFFF;
+  --gris-900: #0F172A;
+}

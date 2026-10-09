@@ -1,0 +1,3 @@
+ ✓  storybook (chromium)  lecciones/4-capturas-y-accesibilidad/panel/tarjeta.stories.tsx > Operativo 364ms
+ ✓  storybook (chromium)  lecciones/4-capturas-y-accesibilidad/panel/tarjeta.stories.tsx > En Mantenimiento 20ms
+      Tests  2 passed (2)

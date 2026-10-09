@@ -1,0 +1,5 @@
+acciones--descuidadas: 2 violaciones (button-name, color-contrast)
+acciones--cuidadas: 0 violaciones
+acciones--orden-invertido: 0 violaciones
+en pantalla, de izquierda a derecha: Editar → Eliminar
+con el teclado, con Tab: Eliminar → Editar

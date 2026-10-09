@@ -1,0 +1,5 @@
+ 1. .boton-comprar  →  background
+ 2. .boton-seguir  →  background
+ 3. .progreso-carrito  →  background
+ 4. .insignia-nueva  →  background
+4 usos de color-accion-principal

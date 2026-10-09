@@ -1,0 +1,4 @@
+  ✘  1 lecciones/5-alturas/error-de-tarjeta.spec.ts:5:1 › el formulario de pago avisa de una tarjeta corta (5.2s)
+    Locator: getByRole('alert')
+    Expected: "La tarjeta debe tener 16 dígitos"
+    Error: element(s) not found

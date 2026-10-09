@@ -1,0 +1,9 @@
+/* Capa semántica: para qué sirve cada color. Cada token apunta a un primitivo. */
+:root {
+  --color-accion-principal: var(--azul-600);
+  --color-texto-sobre-accion: var(--blanco);
+  --color-enlace: var(--azul-600);
+  --color-enlace-visitado: var(--azul-600);
+  --color-borde-foco: var(--azul-600);
+  --color-marca-detalle: var(--azul-600);
+}

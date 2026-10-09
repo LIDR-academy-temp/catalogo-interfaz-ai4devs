@@ -1,0 +1,3 @@
+ ×  storybook (chromium)  lecciones/3-historias/aviso/con-interaccion.stories.tsx > Error Reintentar 191ms
+expected "onReintentar" to be called 1 times, but got 0 times
+      Tests  1 failed (1)

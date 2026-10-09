@@ -1,0 +1,7 @@
+/* Modo oscuro: se reapunta la capa semántica. Los valores crudos no cambian. */
+[data-tema="oscuro"] {
+  --color-accion-principal: var(--azul-400);
+  --color-enlace: var(--azul-400);
+  --color-borde-foco: var(--azul-400);
+  --color-marca-detalle: var(--azul-400);
+}
